@@ -1,0 +1,31 @@
+# Simulation waveforms and compiled binaries
+*.vcd
+*.out
+*.vvp
+
+# Compiled Icarus Verilog executables (extensionless binaries)
+/alu
+/latch
+/mul
+/mux
+/mysim
+/parity
+/swap
+/xor
+GCD/gcd
+ram/ram
+reg_bank/reg_bank
+MIPS32/mips32
+pipeline/pipe*
+!pipeline/*.v
+switch/mux
+
+# Installers and archives
+*.exe
+*.tar.gz
+*.zip
+*.flatpakref
+
+# Temporary / external directories
+repo_clone/
+tharaka4/
